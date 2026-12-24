@@ -1,10 +1,10 @@
 {
   "painel": {
-    "versao": "1.1.1",
+    "versao": "1.1.2",
     "requer": "1.1.0",
-    "arquivo": "painel-1.1.1.js",
-    "sha256": "5acc33a4188589ab28ef7c1e6158de9c5b5b0a9dbd9095c5776315ddf5b00ff6",
-    "novidades": "Pequenos ajustes no painel."
+    "arquivo": "painel-1.1.2.js",
+    "sha256": "1a045097c996eaa09756ff42f34e010fbad0adb6f6c04f394e808175cdf3aa47",
+    "novidades": "FPS corrigido: agora muda em todos os lugares, de 25 a 120. Changelog virou Patch Notes."
   },
   "launcher": {
     "versao": "1.1.0"
