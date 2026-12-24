@@ -1,0 +1,12 @@
+{
+  "painel": {
+    "versao": "1.1.1",
+    "requer": "1.1.0",
+    "arquivo": "painel-1.1.1.js",
+    "sha256": "5acc33a4188589ab28ef7c1e6158de9c5b5b0a9dbd9095c5776315ddf5b00ff6",
+    "novidades": "Pequenos ajustes no painel."
+  },
+  "launcher": {
+    "versao": "1.1.0"
+  }
+}
