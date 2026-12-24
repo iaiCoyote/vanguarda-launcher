@@ -1,10 +1,10 @@
 {
   "painel": {
-    "versao": "1.1.3",
+    "versao": "1.1.4",
     "requer": "1.1.0",
-    "arquivo": "painel-1.1.3.js",
-    "sha256": "b6b5b89e0e8433ea9cf4ffd46e911d30d3019abcf00586becf9a6cf1ca88cb4a",
-    "novidades": "FPS corrigido: agora muda em todos os lugares, de 25 a 120. Changelog virou Patch Notes."
+    "arquivo": "painel-1.1.4.js",
+    "sha256": "d565fb6116567ca929412613fa6683e934cbdc9bf80c69d3204704109d543b7c",
+    "novidades": "O aviso de girar a tela não aparece mais no PC, e as janelinhas (F3) ficam sempre deitadas."
   },
   "launcher": {
     "versao": "1.1.0"
