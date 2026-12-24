@@ -1,10 +1,10 @@
 {
   "painel": {
-    "versao": "1.1.4",
+    "versao": "1.1.5",
     "requer": "1.1.0",
-    "arquivo": "painel-1.1.4.js",
-    "sha256": "d565fb6116567ca929412613fa6683e934cbdc9bf80c69d3204704109d543b7c",
-    "novidades": "O aviso de girar a tela não aparece mais no PC, e as janelinhas (F3) ficam sempre deitadas."
+    "arquivo": "painel-1.1.5.js",
+    "sha256": "4e73c12252ef251ed402e71a7cdab1f13cd851218d181bb14e6e0bb1589dd61e",
+    "novidades": "O bot da fazenda agora também tira os insetos, capina, cuida dos animais e revive as plantas mortas dos amigos."
   },
   "launcher": {
     "versao": "1.1.0"
