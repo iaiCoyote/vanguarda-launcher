@@ -1,10 +1,10 @@
 {
   "painel": {
-    "versao": "1.1.6",
+    "versao": "1.1.7",
     "requer": "1.1.0",
-    "arquivo": "painel-1.1.6.js",
-    "sha256": "2ef3a0bdb360b95863bda5931d4e80631c24290b81b064a5928a9bf18571a525",
-    "novidades": "O bot do Campo de Batalha agora entra sozinho e não sai mais do mapa."
+    "arquivo": "painel-1.1.7.js",
+    "sha256": "b3fe8dfea444ce3dbc10639f92ffae61673aee23ad928dfa9b86a457b9d2b866",
+    "novidades": "O Auto das habilidades agora respeita quando você desliga na luta. No Campo de Batalha, o Auto só liga sozinho com o bot iniciado."
   },
   "launcher": {
     "versao": "1.1.0"
