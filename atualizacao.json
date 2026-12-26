@@ -1,10 +1,10 @@
 {
   "painel": {
-    "versao": "1.2.9",
+    "versao": "1.2.10",
     "requer": "1.1.0",
-    "arquivo": "painel-1.2.9.js",
-    "sha256": "c2a41299f8058e1d1c539bf8ad97d6d6a5f6ae9e219d4cbd0a6f91facda48937",
-    "novidades": "Campo de Batalha automático entra mesmo com as entradas do dia zeradas. Dá para desligar na tela do Campo de Batalha."
+    "arquivo": "painel-1.2.10.js",
+    "sha256": "e5905f0e7da24c16ead8e91ba6ccf806785f45e3c11afd85f8b9946cf017505f",
+    "novidades": "Celular: o FPS escolhido não cai mais para 25 quando o jogo recarrega."
   },
   "launcher": {
     "versao": "1.2.7"
