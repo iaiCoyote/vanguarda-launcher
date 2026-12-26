@@ -1,10 +1,10 @@
 {
   "painel": {
-    "versao": "1.2.8",
+    "versao": "1.2.9",
     "requer": "1.1.0",
-    "arquivo": "painel-1.2.8.js",
-    "sha256": "5e5f760c28d418b459b9b09449cc27630176d4bae66a689fa6466072b39aed3d",
-    "novidades": "Botão Tela cheia: some tudo e fica só o jogo, com um botãozinho dourado para voltar. No celular, a qualidade do desenho se ajusta sozinha para o jogo rodar mais liso, e as Configurações mostram o FPS de verdade."
+    "arquivo": "painel-1.2.9.js",
+    "sha256": "c2a41299f8058e1d1c539bf8ad97d6d6a5f6ae9e219d4cbd0a6f91facda48937",
+    "novidades": "Campo de Batalha automático entra mesmo com as entradas do dia zeradas. Dá para desligar na tela do Campo de Batalha."
   },
   "launcher": {
     "versao": "1.2.7"
