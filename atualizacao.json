@@ -1,10 +1,10 @@
 {
   "painel": {
-    "versao": "1.2.3",
+    "versao": "1.2.4",
     "requer": "1.1.0",
-    "arquivo": "painel-1.2.3.js",
-    "sha256": "a6cb8c5d35e8b593d51d4a0c19402cee6a7ba5e395b47b8385e363ac4e652156",
-    "novidades": "Menu mais organizado, com nome nos botões de baixo. O Parar tudo agora pede um segundo clique. O piloto mostra avisos curtos em cada tarefa e as configurações ficaram divididas em partes."
+    "arquivo": "painel-1.2.4.js",
+    "sha256": "76a66bb862433f536154d955d46f0a37ce900f545002522fe995761e6ba66188",
+    "novidades": "Caminho da Glória: o bot aceita pular os pisos já vencidos e luta até fechar o piso 15, sem gastar diamantes. A dificuldade pode ser escolhida na tela das Diárias."
   },
   "launcher": {
     "versao": "1.2.2"
