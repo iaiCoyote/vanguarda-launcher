@@ -1,10 +1,10 @@
 {
   "painel": {
-    "versao": "1.1.12",
+    "versao": "1.1.13",
     "requer": "1.1.0",
-    "arquivo": "painel-1.1.12.js",
-    "sha256": "7afa427b788e569f9ec5379f678f175012c55fc488a7d6c1ec1578e268089ea8",
-    "novidades": "A Arena automática agora funciona com as contas juntas na mesma sala: as outras dão pronto e o dono inicia. Com 3 ou mais contas abertas, a luta em equipe usa desenhos mais leves para gastar menos memória."
+    "arquivo": "painel-1.1.13.js",
+    "sha256": "706e7ee94336541f238134317ed5d2852d4aa5995c1450eb7b0432f2de895788",
+    "novidades": "A Arena automática agora funciona com as contas juntas na mesma sala: as outras dão pronto e o dono inicia. Com 3 ou mais contas abertas, a luta em equipe gasta bem menos memória."
   },
   "launcher": {
     "versao": "1.1.0"
