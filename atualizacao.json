@@ -1,10 +1,10 @@
 {
   "painel": {
-    "versao": "1.2.10",
+    "versao": "1.2.11",
     "requer": "1.1.0",
-    "arquivo": "painel-1.2.10.js",
-    "sha256": "e5905f0e7da24c16ead8e91ba6ccf806785f45e3c11afd85f8b9946cf017505f",
-    "novidades": "Celular: o FPS escolhido não cai mais para 25 quando o jogo recarrega."
+    "arquivo": "painel-1.2.11.js",
+    "sha256": "8426dbfea02e568ba9a4cca9fa587337c803e322731111749a80032c1fe32022",
+    "novidades": "Celular: o FPS escolhido passa a valer e os bots conseguem acessar o jogo no Android."
   },
   "launcher": {
     "versao": "1.2.7"
