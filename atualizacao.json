@@ -1,10 +1,10 @@
 {
   "painel": {
-    "versao": "1.1.13",
+    "versao": "1.2.1",
     "requer": "1.1.0",
-    "arquivo": "painel-1.1.13.js",
-    "sha256": "706e7ee94336541f238134317ed5d2852d4aa5995c1450eb7b0432f2de895788",
-    "novidades": "A Arena automática agora funciona com as contas juntas na mesma sala: as outras dão pronto e o dono inicia. Com 3 ou mais contas abertas, a luta em equipe gasta bem menos memória."
+    "arquivo": "painel-1.2.1.js",
+    "sha256": "caf3eb2f8f8f64d4992b4ca8539c4a6d3a9b45b75c64259b6d7eae4e1e7eb3da",
+    "novidades": "Visual novo: agora é Vanguarda, preto com dourado, com ícones novos. O menu mostra os nomes e pode ficar só com os ícones, sozinho durante a luta. No Campo de Batalha, o bot não ataca as contas abertas no seu launcher."
   },
   "launcher": {
     "versao": "1.1.0"
