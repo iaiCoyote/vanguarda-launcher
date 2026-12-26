@@ -1,10 +1,10 @@
 {
   "painel": {
-    "versao": "1.2.12",
+    "versao": "1.2.13",
     "requer": "1.1.0",
-    "arquivo": "painel-1.2.12.js",
-    "sha256": "abe0c038269986f00bec2af82dc6fbf00cde1c7ca4d7747d0f3f9ef85afc32a7",
-    "novidades": "Campo de Batalha com 3 ou mais contas gasta menos memória e as contas não reiniciam mais."
+    "arquivo": "painel-1.2.13.js",
+    "sha256": "07f29ef4c1dc41c5dcc37ec1eafb3658da2337c160ba8e89d9810dbcc039337d",
+    "novidades": "Celular: com 2 ou mais contas, o Campo de Batalha e a luta em equipe gastam menos memória."
   },
   "launcher": {
     "versao": "1.2.7"
