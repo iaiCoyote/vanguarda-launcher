@@ -1,10 +1,10 @@
 {
   "painel": {
-    "versao": "1.2.2",
+    "versao": "1.2.3",
     "requer": "1.1.0",
-    "arquivo": "painel-1.2.2.js",
-    "sha256": "34a79528969bd15e6777c1a0d72964a376a2a1372e08ed350beb5cf7428a1a5d",
-    "novidades": "Agora é Vanguarda: visual preto com dourado e ícones novos. O menu mostra os nomes e pode ficar só com os ícones, sozinho durante a luta. No Campo de Batalha, o bot não ataca as contas abertas no seu launcher. No celular, o menu fica sempre só com os ícones."
+    "arquivo": "painel-1.2.3.js",
+    "sha256": "a6cb8c5d35e8b593d51d4a0c19402cee6a7ba5e395b47b8385e363ac4e652156",
+    "novidades": "Menu mais organizado, com nome nos botões de baixo. O Parar tudo agora pede um segundo clique. O piloto mostra avisos curtos em cada tarefa e as configurações ficaram divididas em partes."
   },
   "launcher": {
     "versao": "1.2.2"
