@@ -1,10 +1,10 @@
 {
   "painel": {
-    "versao": "1.2.1",
+    "versao": "1.2.2",
     "requer": "1.1.0",
-    "arquivo": "painel-1.2.1.js",
-    "sha256": "caf3eb2f8f8f64d4992b4ca8539c4a6d3a9b45b75c64259b6d7eae4e1e7eb3da",
-    "novidades": "Visual novo: agora é Vanguarda, preto com dourado, com ícones novos. O menu mostra os nomes e pode ficar só com os ícones, sozinho durante a luta. No Campo de Batalha, o bot não ataca as contas abertas no seu launcher."
+    "arquivo": "painel-1.2.2.js",
+    "sha256": "34a79528969bd15e6777c1a0d72964a376a2a1372e08ed350beb5cf7428a1a5d",
+    "novidades": "Agora é Vanguarda: visual preto com dourado e ícones novos. O menu mostra os nomes e pode ficar só com os ícones, sozinho durante a luta. No Campo de Batalha, o bot não ataca as contas abertas no seu launcher. No celular, o menu fica sempre só com os ícones."
   },
   "launcher": {
     "versao": "1.1.0"
