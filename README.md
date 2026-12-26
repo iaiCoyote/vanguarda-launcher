@@ -20,6 +20,8 @@ Já usava a versão com o nome antigo? Feche ela, extraia esta e abra: seus logi
 
 ## Atualizar
 
-No PC, clique em **Atualizar o launcher**. Com o menu escondido, e no celular, é o ícone de setas no alto da barra lateral.
+O launcher procura versão nova toda vez que abre e já entra atualizado. Também dá para clicar em **Atualizar o launcher**, o ícone de setas na barra lateral.
+
+Quando a mudança é no programa do PC, o botão abre a página para baixar o `.zip` novo: feche o launcher, extraia e abra. Seus logins e ajustes continuam.
 
 Licença MIT (veja LICENSE).
