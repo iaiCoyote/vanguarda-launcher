@@ -1,10 +1,10 @@
 {
   "painel": {
-    "versao": "1.1.7",
+    "versao": "1.1.10",
     "requer": "1.1.0",
-    "arquivo": "painel-1.1.7.js",
-    "sha256": "b3fe8dfea444ce3dbc10639f92ffae61673aee23ad928dfa9b86a457b9d2b866",
-    "novidades": "O Auto das habilidades agora respeita quando você desliga na luta. No Campo de Batalha, o Auto só liga sozinho com o bot iniciado."
+    "arquivo": "painel-1.1.10.js",
+    "sha256": "03318380d078b018290e9d8ef073272f267b0af8fb877c26378279ed75b66ecd",
+    "novidades": "O piloto automático agora entra no Eremitério e no boss da guilda (Terra dos Sonhos), insiste na Arena e no Coliseu até o horário acabar e reconecta melhor quando a conexão cai."
   },
   "launcher": {
     "versao": "1.1.0"
