@@ -1,10 +1,10 @@
 {
   "painel": {
-    "versao": "1.2.11",
+    "versao": "1.2.12",
     "requer": "1.1.0",
-    "arquivo": "painel-1.2.11.js",
-    "sha256": "8426dbfea02e568ba9a4cca9fa587337c803e322731111749a80032c1fe32022",
-    "novidades": "Celular: o FPS escolhido passa a valer e os bots conseguem acessar o jogo no Android."
+    "arquivo": "painel-1.2.12.js",
+    "sha256": "abe0c038269986f00bec2af82dc6fbf00cde1c7ca4d7747d0f3f9ef85afc32a7",
+    "novidades": "Campo de Batalha com 3 ou mais contas gasta menos memória e as contas não reiniciam mais."
   },
   "launcher": {
     "versao": "1.2.7"
