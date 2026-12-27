@@ -1,10 +1,10 @@
 {
   "painel": {
-    "versao": "1.2.13",
+    "versao": "1.2.14",
     "requer": "1.1.0",
-    "arquivo": "painel-1.2.13.js",
-    "sha256": "07f29ef4c1dc41c5dcc37ec1eafb3658da2337c160ba8e89d9810dbcc039337d",
-    "novidades": "Celular: com 2 ou mais contas, o Campo de Batalha e a luta em equipe gastam menos memória."
+    "arquivo": "painel-1.2.14.js",
+    "sha256": "db29125f985a7bcc45f093d4636814809763dc1b226c3412867ff857841f2c50",
+    "novidades": "Arena e Coliseu: sem o bot iniciado, o launcher não usa mais runa, habilidades nem liga o Auto."
   },
   "launcher": {
     "versao": "1.2.7"
