@@ -1,10 +1,10 @@
 {
   "painel": {
-    "versao": "1.2.20",
+    "versao": "1.2.21",
     "requer": "1.1.0",
-    "arquivo": "painel-1.2.20b.js",
-    "sha256": "e1d5ed32f7c33050efc017a43bf764a4ff2859558371d4e272b496c8191e8dd5",
-    "novidades": "Botão Patch Notes no menu, com as correções da Mina de Ametista."
+    "arquivo": "painel-1.2.21.js",
+    "sha256": "2936961fec3a85e5223fb4a1c6860ae1f0eb8e1f39ea75953537077517e237a5",
+    "novidades": "Economia de memória em todos os eventos, com 3 contas ou mais."
   },
   "launcher": {
     "versao": "1.2.7"
