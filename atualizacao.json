@@ -1,10 +1,10 @@
 {
   "painel": {
-    "versao": "1.2.15",
+    "versao": "1.2.19",
     "requer": "1.1.0",
-    "arquivo": "painel-1.2.15.js",
-    "sha256": "8234fced8c9d245d9e5834e393c93b80fa776c320785c283a13bc11f4092bbbb",
-    "novidades": "Mina de Ametista: o bot agora vai direto aos minérios e coleta."
+    "arquivo": "painel-1.2.19.js",
+    "sha256": "c36f921fcf91d63ee8104727b0479e69b5fb42800bc76904955a4630cc4adcee",
+    "novidades": "Mina de Ametista: entra sozinho, coleta duas vezes em cada ametista até fechar 200, entrega e pega outro carrinho até as 4 entregas."
   },
   "launcher": {
     "versao": "1.2.7"
