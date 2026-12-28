@@ -2,9 +2,9 @@
   "painel": {
     "versao": "1.2.20",
     "requer": "1.1.0",
-    "arquivo": "painel-1.2.20.js",
-    "sha256": "e08e04cbaa0bd1885ee1e6744914b5e307ce4a335a4ff49b335695d83ff322ea",
-    "novidades": "Botão Patch Notes no menu: tudo o que foi atualizado e corrigido em cada versão, incluindo a Mina de Ametista."
+    "arquivo": "painel-1.2.20b.js",
+    "sha256": "e1d5ed32f7c33050efc017a43bf764a4ff2859558371d4e272b496c8191e8dd5",
+    "novidades": "Botão Patch Notes no menu, com as correções da Mina de Ametista."
   },
   "launcher": {
     "versao": "1.2.7"
