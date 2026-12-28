@@ -2,9 +2,9 @@
   "painel": {
     "versao": "1.2.21",
     "requer": "1.1.0",
-    "arquivo": "painel-1.2.21.js",
-    "sha256": "2936961fec3a85e5223fb4a1c6860ae1f0eb8e1f39ea75953537077517e237a5",
-    "novidades": "Economia de memória em todos os eventos, com 3 contas ou mais."
+    "arquivo": "painel-1.2.21b.js",
+    "sha256": "b88788db8299e3fdd544084fe335d7b7c114d700a1af2686eca7375f37178405",
+    "novidades": "Otimização: economia de memória em todos os eventos, com 3 contas ou mais."
   },
   "launcher": {
     "versao": "1.2.7"
