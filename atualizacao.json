@@ -1,10 +1,10 @@
 {
   "painel": {
-    "versao": "1.2.21",
+    "versao": "1.2.23",
     "requer": "1.1.0",
-    "arquivo": "painel-1.2.21b.js",
-    "sha256": "b88788db8299e3fdd544084fe335d7b7c114d700a1af2686eca7375f37178405",
-    "novidades": "Otimização: economia de memória em todos os eventos, com 3 contas ou mais."
+    "arquivo": "painel-1.2.23.js",
+    "sha256": "b654dab19b1cf80c626cda44e0bb6c8ab1f53daa14224a2414897faae1d91c36",
+    "novidades": "Fundos exclusivos da sala de espera, progresso de títulos e temas do castelo no Natal."
   },
   "launcher": {
     "versao": "1.2.7"
