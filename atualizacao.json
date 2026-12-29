@@ -1,10 +1,10 @@
 {
   "painel": {
-    "versao": "1.2.27",
+    "versao": "1.2.28",
     "requer": "1.1.0",
-    "arquivo": "painel-1.2.27.js",
-    "sha256": "e26dc8334c0185d45b86448c682674ea638a04fa0d424a748fc9658d0ac00c55",
-    "novidades": "Missão de Ciclo automática, no piloto e em Recursos, com caixinha para liberar até 500 diamantes vinculados por semana."
+    "arquivo": "painel-1.2.28.js",
+    "sha256": "6c5a43e7e2d6b084870e1c6276382e9e834856f782f921ba26a6d15872911ac6",
+    "novidades": "Missão de Ciclo gasta menos diamantes: abre espaço no quartel e reaproveita gemas. Quadro de títulos menor no celular."
   },
   "launcher": {
     "versao": "1.2.7"
