@@ -1,10 +1,10 @@
 {
   "painel": {
-    "versao": "1.2.23",
+    "versao": "1.2.27",
     "requer": "1.1.0",
-    "arquivo": "painel-1.2.23.js",
-    "sha256": "b654dab19b1cf80c626cda44e0bb6c8ab1f53daa14224a2414897faae1d91c36",
-    "novidades": "Fundos exclusivos da sala de espera, progresso de títulos e temas do castelo no Natal."
+    "arquivo": "painel-1.2.27.js",
+    "sha256": "e26dc8334c0185d45b86448c682674ea638a04fa0d424a748fc9658d0ac00c55",
+    "novidades": "Missão de Ciclo automática, no piloto e em Recursos, com caixinha para liberar até 500 diamantes vinculados por semana."
   },
   "launcher": {
     "versao": "1.2.7"
