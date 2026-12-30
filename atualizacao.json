@@ -1,10 +1,10 @@
 {
   "painel": {
-    "versao": "1.2.29",
+    "versao": "1.2.30",
     "requer": "1.1.0",
-    "arquivo": "painel-1.2.29.js",
-    "sha256": "2e8cbe7228ef78bbf5fa953daba8a884f2fe6687bea37c370c6b31561ab41141",
-    "novidades": "Arena, Coliseu e Campo de Batalha automáticos desabilitados. FPS máximo de 60."
+    "arquivo": "painel-1.2.30.js",
+    "sha256": "f4d25bc18e42ac32a4d875cc774888dbff651a1fbb712dc5ec284c7ba553b6cb",
+    "novidades": "Correção: as Diárias não entram mais no evento da guilda e saem logo depois."
   },
   "launcher": {
     "versao": "1.2.29"
