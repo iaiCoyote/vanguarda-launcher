@@ -1,10 +1,10 @@
 {
   "painel": {
-    "versao": "1.2.31",
+    "versao": "1.2.32",
     "requer": "1.1.0",
-    "arquivo": "painel-1.2.31.js",
-    "sha256": "a199dff935c43b6be60167395fbc3235c0bd859eec4a41458dcbe500c5369ba6",
-    "novidades": "Bot de Planos: procura a torre primeiro em volta do portal e não fica mais travado sem andar."
+    "arquivo": "painel-1.2.32.js",
+    "sha256": "5564ce111de1305c1939bfbd4f8f7d78b49169251ac773bb83246eed04467108",
+    "novidades": "Bot de Planos não fica mais parado depois das lutas e passa por cima dos julgamentos. Opção de 90 FPS em teste."
   },
   "launcher": {
     "versao": "1.2.29"
