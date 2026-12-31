@@ -1,10 +1,10 @@
 {
   "painel": {
-    "versao": "1.2.33",
+    "versao": "1.2.34",
     "requer": "1.1.0",
-    "arquivo": "painel-1.2.33.js",
-    "sha256": "dc2c35c44956128f2614ee2ae7d8381255dca796fdfe9e0123e305ffcae63c01",
-    "novidades": "7 cidades novas para o castelo e 6 cenários gigantes para Arena, Coliseu e Campo de Batalha, em Visual."
+    "arquivo": "painel-1.2.34.js",
+    "sha256": "5545e2e1a748a3b67c8f27580fa1f270bdbf1ca70ce33fec5b53886e79d6eda9",
+    "novidades": "Formação Mágica automática, agora em Recursos."
   },
   "launcher": {
     "versao": "1.2.29"
