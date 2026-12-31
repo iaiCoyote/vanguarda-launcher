@@ -1,10 +1,10 @@
 {
   "painel": {
-    "versao": "1.2.30",
+    "versao": "1.2.31",
     "requer": "1.1.0",
-    "arquivo": "painel-1.2.30.js",
-    "sha256": "f4d25bc18e42ac32a4d875cc774888dbff651a1fbb712dc5ec284c7ba553b6cb",
-    "novidades": "Correção: as Diárias não entram mais no evento da guilda e saem logo depois."
+    "arquivo": "painel-1.2.31.js",
+    "sha256": "a199dff935c43b6be60167395fbc3235c0bd859eec4a41458dcbe500c5369ba6",
+    "novidades": "Bot de Planos: procura a torre primeiro em volta do portal e não fica mais travado sem andar."
   },
   "launcher": {
     "versao": "1.2.29"
