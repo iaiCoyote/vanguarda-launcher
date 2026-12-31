@@ -1,10 +1,10 @@
 {
   "painel": {
-    "versao": "1.2.32",
+    "versao": "1.2.33",
     "requer": "1.1.0",
-    "arquivo": "painel-1.2.32.js",
-    "sha256": "5564ce111de1305c1939bfbd4f8f7d78b49169251ac773bb83246eed04467108",
-    "novidades": "Bot de Planos não fica mais parado depois das lutas e passa por cima dos julgamentos. Opção de 90 FPS em teste."
+    "arquivo": "painel-1.2.33.js",
+    "sha256": "dc2c35c44956128f2614ee2ae7d8381255dca796fdfe9e0123e305ffcae63c01",
+    "novidades": "7 cidades novas para o castelo e 6 cenários gigantes para Arena, Coliseu e Campo de Batalha, em Visual."
   },
   "launcher": {
     "versao": "1.2.29"
