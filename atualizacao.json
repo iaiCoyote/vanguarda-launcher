@@ -1,10 +1,10 @@
 {
   "painel": {
-    "versao": "1.2.34",
+    "versao": "1.2.36",
     "requer": "1.1.0",
-    "arquivo": "painel-1.2.34.js",
-    "sha256": "5545e2e1a748a3b67c8f27580fa1f270bdbf1ca70ce33fec5b53886e79d6eda9",
-    "novidades": "Formação Mágica automática, agora em Recursos."
+    "arquivo": "painel-1.2.36.js",
+    "sha256": "1c4bfd6ba93ec445a0eb32ca0dfe46dab536e805861d63ea51d27e512f7e3188",
+    "novidades": "Bot de Planos: não trava mais depois da luta nem em cima de NPC, e começa as lutas com a runa Z."
   },
   "launcher": {
     "versao": "1.2.29"
