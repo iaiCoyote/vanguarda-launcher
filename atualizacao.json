@@ -1,10 +1,10 @@
 {
   "painel": {
-    "versao": "1.2.36",
+    "versao": "1.2.37",
     "requer": "1.1.0",
-    "arquivo": "painel-1.2.36.js",
-    "sha256": "1c4bfd6ba93ec445a0eb32ca0dfe46dab536e805861d63ea51d27e512f7e3188",
-    "novidades": "Bot de Planos: não trava mais depois da luta nem em cima de NPC, e começa as lutas com a runa Z."
+    "arquivo": "painel-1.2.37.js",
+    "sha256": "c534a35a9438d5aafcaa1dd5ee20eb933bd3b0c154861e4af2edf525e1f9f4c6",
+    "novidades": "Bot de Planos: pega as chaves com os patrulhadores e abre os baús de prata."
   },
   "launcher": {
     "versao": "1.2.29"
