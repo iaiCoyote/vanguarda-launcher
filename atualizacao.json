@@ -1,10 +1,10 @@
 {
   "painel": {
-    "versao": "1.2.37",
+    "versao": "1.2.38",
     "requer": "1.1.0",
-    "arquivo": "painel-1.2.37.js",
-    "sha256": "c534a35a9438d5aafcaa1dd5ee20eb933bd3b0c154861e4af2edf525e1f9f4c6",
-    "novidades": "Bot de Planos: pega as chaves com os patrulhadores e abre os baús de prata."
+    "arquivo": "painel-1.2.38.js",
+    "sha256": "3d42bf64bdf3836c69c0680499febe8992df24f6e476aed048149c02edb9ab45",
+    "novidades": "Launcher mais leve. A pedido da equipe Remake, para manter a estabilidade do jogo e a competição justa, o FPS máximo agora é 60 e Arena, Coliseu e Campo de Batalha automáticos seguem desabilitados."
   },
   "launcher": {
     "versao": "1.2.29"
