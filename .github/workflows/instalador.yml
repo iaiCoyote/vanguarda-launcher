@@ -1,0 +1,77 @@
+# Quando atualizacao.json muda, monta o instalador do Windows com o painel novo
+# e publica o lancamento. O aplicativo do Android vai junto sem mudar: ele se atualiza sozinho.
+name: Instalador
+on:
+  push:
+    branches: [main]
+    paths: [atualizacao.json, .github/workflows/instalador.yml]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: instalador
+jobs:
+  montar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Montar e publicar
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          cat > "$RUNNER_TEMP/montar.py" <<'PY'
+          import copy, hashlib, json, os, re, subprocess, sys, zipfile
+          T = os.environ['RUNNER_TEMP']; APP = 'Vanguarda Launcher/resources/app/'
+          ZIP, APK = 'Vanguarda-Launcher.zip', 'Vanguarda-Launcher-MOBILE-Android.apk'
+          gh = lambda *a, **k: subprocess.run(['gh', *a], check=k.get('check', True), capture_output=True, text=True)
+          p = json.load(open('atualizacao.json', encoding='utf-8'))['painel']
+          v, arq = p['versao'], p['arquivo']
+          if not re.fullmatch(r'\d+\.\d+\.\d+', v) or arq != f'painel-{v}.js': sys.exit('atualizacao.json invalido')
+          novo = open(arq, 'rb').read()
+          if hashlib.sha256(novo).hexdigest() != p['sha256']: sys.exit('o painel nao confere com o sha256')
+          if gh('release', 'view', 'v' + v, check=False).returncode == 0: print('ja existe', v); sys.exit()
+          gh('release', 'download', '--pattern', ZIP, '--pattern', APK, '--dir', T)
+          os.mkdir(T + '/novo'); saida = f'{T}/novo/{ZIP}'; feitos = set()
+          a = zipfile.ZipFile(f'{T}/{ZIP}')
+          with zipfile.ZipFile(saida, 'w', zipfile.ZIP_DEFLATED, compresslevel=9) as z:
+              for i in a.infolist():
+                  d = a.read(i)
+                  if i.filename == APP + 'src/painel.js': d = novo; feitos.add(1)
+                  elif i.filename == APP + 'package.json':
+                      d, n = re.subn(rb'("version": *")[^"]+', lambda m: m[1] + v.encode(), d); feitos.add(2) if n == 1 else None
+                  elif i.filename.endswith('/LEIA-ME.txt'): d = re.sub(rb'(LAUNCHER )\d+\.\d+\.\d+', lambda m: m[1] + v.encode(), d)
+                  z.writestr(copy.copy(i), d, zipfile.ZIP_STORED if i.is_dir() else zipfile.ZIP_DEFLATED)
+          if feitos != {1, 2} or zipfile.ZipFile(saida).testzip(): sys.exit('o instalador nao ficou completo')
+          nota = f'''## Qual arquivo baixar
+
+          | Seu aparelho | Arquivo |
+          | --- | --- |
+          | **PC (Windows)** | `{ZIP}` |
+          | **Celular (Android 8 ou mais novo, versão de teste)** | `{APK}` |
+
+          **Não baixe os dois arquivos "Source code".** Eles não abrem o launcher.
+
+          ## Como instalar no PC
+
+          1. Baixe `{ZIP}`.
+          2. Extraia a pasta inteira. Não abra o programa de dentro do zip.
+          3. Abra `Vanguarda Launcher.exe`. O Windows pode mostrar um aviso, porque o programa não tem assinatura digital.
+
+          Já usa o launcher? Basta clicar em **Atualizar o launcher**. Seus logins e ajustes continuam.
+
+          ## Como instalar no celular
+
+          1. Baixe `{APK}`.
+          2. Abra o arquivo e permita a instalação por fora da loja. O aplicativo se atualiza sozinho.
+
+          ## Novidades da {v}
+
+          {p.get('novidades', '')}
+
+          O launcher é independente e não é oficial do Legend Remake.
+          '''
+          open(T + '/nota.md', 'w', encoding='utf-8').write(re.sub(r'(?m)^ +', '', nota))
+          print(gh('release', 'create', 'v' + v, saida, f'{T}/{APK}', '--target', os.environ['GITHUB_SHA'], '--latest', '--title', f'Vanguarda Launcher {v} (PC e celular Android)', '--notes-file', T + '/nota.md').stdout)
+          PY
+          python3 "$RUNNER_TEMP/montar.py"
