@@ -1,10 +1,10 @@
 {
   "painel": {
-    "versao": "1.2.38",
+    "versao": "1.2.41",
     "requer": "1.1.0",
-    "arquivo": "painel-1.2.38.js",
-    "sha256": "3d42bf64bdf3836c69c0680499febe8992df24f6e476aed048149c02edb9ab45",
-    "novidades": "Launcher mais leve. A pedido da equipe Remake, para manter a estabilidade do jogo e a competição justa, o FPS máximo agora é 60 e Arena, Coliseu e Campo de Batalha automáticos seguem desabilitados."
+    "arquivo": "painel-1.2.41.js",
+    "sha256": "e20d6040577506ec17f2cd4731f629f63f9e1d90e00826dbee93f0aa6785470b",
+    "novidades": "Multiplayer com escolha do mapa, luta com todos os monstros e chefão por último. Campanha com escolha no menu. Missão de Ciclo entrega as cartas da Ilha dos Einherjars sem gastar diamantes."
   },
   "launcher": {
     "versao": "1.2.29"
