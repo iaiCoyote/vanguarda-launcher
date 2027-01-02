@@ -1,10 +1,10 @@
 {
   "painel": {
-    "versao": "1.2.41",
+    "versao": "1.2.42",
     "requer": "1.1.0",
-    "arquivo": "painel-1.2.41.js",
-    "sha256": "e20d6040577506ec17f2cd4731f629f63f9e1d90e00826dbee93f0aa6785470b",
-    "novidades": "Multiplayer com escolha do mapa, luta com todos os monstros e chefão por último. Campanha com escolha no menu. Missão de Ciclo entrega as cartas da Ilha dos Einherjars sem gastar diamantes."
+    "arquivo": "painel-1.2.42.js",
+    "sha256": "92a78051b34faecd2cec60778fd2469fb1d3b8e1794d3d9eafdd2c00b8129d8e",
+    "novidades": ""
   },
   "launcher": {
     "versao": "1.2.29"
